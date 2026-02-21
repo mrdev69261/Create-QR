@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>QR Code Generator</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="page">
+    <main class="card">
+
+      <header class="heading">
+        <h1>Generate any QR code</h1>
+      </header>
+
+      <section class="content">
+
+        <div class="qr-wrap">
+          <img src="assests/qr-code.jpg" alt="QR Code" class="qr">
+        </div>
+
+        <form class="controls" onsubmit="return false;">
+          <input
+            type="text"
+            id="inp1"
+            class="inp1"
+            placeholder="Enter URL or text..."
+          />
+
+          <button type="button" id="btn1" class="btn1">
+            Generate
+          </button>
+
+          <button type="button" id="downloadBtn" class="btn1" disabled>
+            Download QR
+          </button>
+        </form>
+
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
